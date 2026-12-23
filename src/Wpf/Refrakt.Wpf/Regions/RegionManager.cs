@@ -7,14 +7,13 @@ using System.Globalization;
 using System.Linq;
 using System.Reflection;
 using System.Threading;
+using System.Windows;
 using Refrakt.Common;
 using Refrakt.Events;
 using Refrakt.Ioc;
+using Refrakt.Ioc.Internals;
 using Refrakt.Properties;
 using Refrakt.Regions.Behaviors;
-using Refrakt.Ioc.Internals;
-
-using System.Windows;
 
 
 namespace Refrakt.Regions

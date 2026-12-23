@@ -2,10 +2,9 @@
 
 using System;
 using System.ComponentModel;
-using Refrakt.Properties;
 using System.Globalization;
-
 using System.Windows;
+using Refrakt.Properties;
 
 namespace Refrakt.Regions.Behaviors
 {

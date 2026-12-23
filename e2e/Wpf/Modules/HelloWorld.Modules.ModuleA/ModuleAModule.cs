@@ -8,7 +8,7 @@ namespace HelloWorld.Modules.ModuleA
     {
         public void OnInitialized(IContainerProvider containerProvider)
         {
-            
+
         }
 
         public void RegisterTypes(IContainerRegistry containerRegistry)

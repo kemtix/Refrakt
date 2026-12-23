@@ -1,7 +1,7 @@
-﻿using Refrakt.Commands;
+﻿using System;
+using Refrakt.Commands;
 using Refrakt.Mvvm;
 using Refrakt.Services.Dialogs;
-using System;
 
 namespace HelloWorld.Dialogs
 {

@@ -1,6 +1,6 @@
+using System.Windows;
 using HelloWorld.Views;
 using Refrakt.Ioc;
-using System.Windows;
 using Refrakt.Modularity;
 
 namespace HelloWorld

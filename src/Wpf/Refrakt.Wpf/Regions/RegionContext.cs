@@ -1,9 +1,8 @@
 
 
-using Refrakt.Common;
 using System;
-
 using System.Windows;
+using Refrakt.Common;
 
 namespace Refrakt.Regions
 {

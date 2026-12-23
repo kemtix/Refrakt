@@ -1,5 +1,5 @@
-﻿using Refrakt.Services.Dialogs;
-using System;
+﻿using System;
+using Refrakt.Services.Dialogs;
 
 namespace HelloWorld.Core
 {

@@ -2,11 +2,10 @@
 
 using System;
 using System.Collections.Generic;
-using System.Linq;
 using System.Collections.Specialized;
-using Refrakt.Common;
-
+using System.Linq;
 using System.Windows;
+using Refrakt.Common;
 
 namespace Refrakt.Regions.Behaviors
 {

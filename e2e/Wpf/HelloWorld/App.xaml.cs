@@ -1,8 +1,8 @@
-﻿using HelloWorld.Views;
-using Refrakt.Ioc;
-using System.Windows;
-using Refrakt.Modularity;
+﻿using System.Windows;
 using HelloWorld.Modules.ModuleA;
+using HelloWorld.Views;
+using Refrakt.Ioc;
+using Refrakt.Modularity;
 
 namespace HelloWorld
 {

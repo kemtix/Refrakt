@@ -26,7 +26,7 @@ namespace Refrakt.Tests.Events
             var delegateReference = new DelegateReference((Action<string>)delegates.DoEvent, false);
 
             delegates = null;
-            await Task.Delay(100);
+            await Task.Delay(100, TestContext.Current.CancellationToken);
             GC.Collect();
 
             Assert.Null(delegateReference.Target);
@@ -44,7 +44,7 @@ namespace Refrakt.Tests.Events
 
             GC.KeepAlive(delegates);  //Makes delegates ineligible for garbage collection until this point (to prevent oompiler optimizations that may release the referenced object prematurely).
             delegates = null;
-            await Task.Delay(100);
+            await Task.Delay(100, TestContext.Current.CancellationToken);
             GC.Collect();
 
             Assert.Null(delegateReference.Target);
@@ -72,7 +72,7 @@ namespace Refrakt.Tests.Events
 
             var originalAction = new WeakReference(myAction);
             myAction = null;
-            await Task.Delay(100);
+            await Task.Delay(100, TestContext.Current.CancellationToken);
             GC.Collect();
             Assert.False(originalAction.IsAlive);
 
@@ -89,7 +89,7 @@ namespace Refrakt.Tests.Events
             var action = new DelegateReference((Action<string>)handler.DoEvent, false);
 
             handler = null;
-            await Task.Delay(100);
+            await Task.Delay(100, TestContext.Current.CancellationToken);
             GC.Collect();
             Assert.False(weakHandlerRef.IsAlive);
 
@@ -126,7 +126,7 @@ namespace Refrakt.Tests.Events
             handler = null;
 
             // Intentional delay to encourage Garbage Collection to actually occur
-            await Task.Delay(100);
+            await Task.Delay(100, TestContext.Current.CancellationToken);
             GC.Collect();
             Assert.False(weakHandlerRef.IsAlive);
 
