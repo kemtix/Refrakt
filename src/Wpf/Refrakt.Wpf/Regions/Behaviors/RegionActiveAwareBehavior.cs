@@ -4,9 +4,8 @@ using System;
 using System.Collections.Specialized;
 using System.Linq;
 using System.Reflection;
-using Refrakt.Common;
-
 using System.Windows;
+using Refrakt.Common;
 
 namespace Refrakt.Regions.Behaviors
 {

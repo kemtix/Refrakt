@@ -1,10 +1,9 @@
 
 
 using System;
-using Refrakt.Properties;
-using Refrakt.Common;
-
 using System.Windows;
+using Refrakt.Common;
+using Refrakt.Properties;
 
 namespace Refrakt.Regions.Behaviors
 {

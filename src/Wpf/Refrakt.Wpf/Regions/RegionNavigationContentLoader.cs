@@ -2,12 +2,11 @@ using System;
 using System.Collections.Generic;
 using System.Globalization;
 using System.Linq;
+using System.Windows;
 using Refrakt.Common;
 using Refrakt.Ioc;
 using Refrakt.Ioc.Internals;
 using Refrakt.Properties;
-
-using System.Windows;
 
 
 namespace Refrakt.Regions

@@ -1,12 +1,11 @@
 
 
-using Refrakt.Properties;
 using System;
 using System.Collections.Specialized;
 using System.Linq;
-
 using System.Windows.Controls;
 using System.Windows.Data;
+using Refrakt.Properties;
 
 namespace Refrakt.Regions
 {

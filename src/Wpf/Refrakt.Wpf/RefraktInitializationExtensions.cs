@@ -1,13 +1,12 @@
-﻿using Refrakt.Events;
+﻿using System.Windows.Controls;
+using System.Windows.Controls.Primitives;
+using Refrakt.Events;
 using Refrakt.Ioc;
 using Refrakt.Modularity;
 using Refrakt.Mvvm;
 using Refrakt.Regions;
 using Refrakt.Regions.Behaviors;
 using Refrakt.Services.Dialogs;
-
-using System.Windows.Controls;
-using System.Windows.Controls.Primitives;
 
 namespace Refrakt
 {

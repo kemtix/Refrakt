@@ -1,10 +1,9 @@
-using Refrakt.Properties;
 using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
 using System.Globalization;
-
 using System.Windows;
+using Refrakt.Properties;
 
 namespace Refrakt.Regions.Behaviors
 {

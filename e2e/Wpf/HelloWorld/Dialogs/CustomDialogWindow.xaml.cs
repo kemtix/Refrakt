@@ -1,5 +1,5 @@
-﻿using Refrakt.Services.Dialogs;
-using System.Windows;
+﻿using System.Windows;
+using Refrakt.Services.Dialogs;
 
 namespace HelloWorld.Dialogs
 {

@@ -1,7 +1,7 @@
-﻿using Refrakt.Commands;
+﻿using HelloWorld.Core;
+using Refrakt.Commands;
 using Refrakt.Mvvm;
 using Refrakt.Services.Dialogs;
-using HelloWorld.Core;
 
 namespace HelloWorld.Modules.ModuleA.ViewModels
 {

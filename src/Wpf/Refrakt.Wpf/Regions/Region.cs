@@ -4,12 +4,11 @@ using System.ComponentModel;
 using System.Diagnostics.CodeAnalysis;
 using System.Globalization;
 using System.Linq;
-using Refrakt.Properties;
-using Refrakt.Ioc;
-
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Data;
+using Refrakt.Ioc;
+using Refrakt.Properties;
 
 namespace Refrakt.Regions
 {

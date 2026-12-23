@@ -3,12 +3,11 @@
 using System;
 using System.Collections.Generic;
 using System.Collections.Specialized;
-using Refrakt.Properties;
-
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Controls.Primitives;
 using System.Windows.Data;
+using Refrakt.Properties;
 
 namespace Refrakt.Regions.Behaviors
 {

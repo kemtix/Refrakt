@@ -35,7 +35,7 @@ namespace HelloWorld.ViewModels
         {
             _dialogService = dialogService;
             _regionManager = regionManager;
-            ShowDialogCommand = new DelegateCommand(ShowDialog);            
+            ShowDialogCommand = new DelegateCommand(ShowDialog);
         }
 
         private void ShowDialog()

@@ -78,7 +78,7 @@ namespace Refrakt.Wpf.Tests
             list.Add("foo", value);
             list.RemoveValue("foo", value);
 
-            Assert.Equal(0, list["foo"].Count);
+            Assert.Empty(list["foo"]);
         }
 
         [Fact]
@@ -90,7 +90,7 @@ namespace Refrakt.Wpf.Tests
 
             list.RemoveValue(value);
 
-            Assert.Equal(0, list.Values.Count);
+            Assert.Empty(list.Values);
         }
 
         [Fact]
@@ -125,7 +125,7 @@ namespace Refrakt.Wpf.Tests
             bool removed = list.Remove("foo");
 
             Assert.True(removed);
-            Assert.Equal(0, list.Keys.Count);
+            Assert.Empty(list.Keys);
         }
 
         [Fact]
@@ -138,7 +138,7 @@ namespace Refrakt.Wpf.Tests
 
             list["foo"] = values;
 
-            Assert.Equal(1, list["foo"].Count);
+            Assert.Single(list["foo"]);
         }
 
         [Fact]

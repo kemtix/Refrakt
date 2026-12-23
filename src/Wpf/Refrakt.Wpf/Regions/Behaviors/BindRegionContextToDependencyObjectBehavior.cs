@@ -1,11 +1,10 @@
 
 
-using Refrakt.Common;
 using System.Collections;
 using System.Collections.Specialized;
 using System.ComponentModel;
-
 using System.Windows;
+using Refrakt.Common;
 
 namespace Refrakt.Regions.Behaviors
 {

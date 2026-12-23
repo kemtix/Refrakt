@@ -1,8 +1,8 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
-using Refrakt.Mvvm;
 using System.Windows;
+using Refrakt.Mvvm;
 
 namespace Refrakt.Common
 {
